@@ -1,5 +1,7 @@
 # honest-vies-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-vies-mcp -->
+
 Local MCP server for the **EU VIES VAT number validator** (the authoritative EU-wide check used before issuing 0% VAT cross-border invoices) — no authentication, no rate limit, no cloud middle.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -59,6 +61,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-vies-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add vies -- uvx honest-vies-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "vies": {
+      "command": "uvx",
+      "args": ["honest-vies-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-vies-mcp` works too; it installs the `honest-vies-mcp` command.
 
 ## Example usage
 
