@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """honest-vies-mcp — MCP server for the EU VIES VAT number validation API.
 
 Wraps the European Commission's VIES REST endpoint (https://ec.europa.eu/
